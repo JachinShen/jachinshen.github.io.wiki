@@ -1,2 +1,3 @@
-Welcome to the Jachinshen wiki!
-[德语学习](Deutsch)
+# JachinShen's Wiki
+
+- [德语学习](Deutsch)
